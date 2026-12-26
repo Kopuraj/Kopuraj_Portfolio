@@ -29,6 +29,19 @@ export default function ProjectDetail() {
         </div>
       </div>
 
+      {project.status && (
+        <div style={{
+          display: 'flex', gap: '0.9rem', alignItems: 'flex-start',
+          padding: '1rem 1.25rem', marginBottom: '2rem', borderRadius: '12px',
+          background: 'rgba(250, 204, 21, 0.08)', border: '1px solid rgba(250, 204, 21, 0.4)'
+        }}>
+          <i className="fas fa-flask" style={{ color: '#facc15', marginTop: '0.2rem' }}></i>
+          <p style={{ color: 'var(--text-secondary)', lineHeight: 1.7, margin: 0 }}>
+            <strong style={{ color: '#facc15' }}>{project.status}:</strong> {project.statusNote}
+          </p>
+        </div>
+      )}
+
       {project.coverImage && (
         <div style={{
           width: '100%', borderRadius: '12px', overflow: 'hidden',
@@ -64,6 +77,32 @@ export default function ProjectDetail() {
               loop 
               style={{ width: '100%', display: 'block', maxHeight: '600px', objectFit: 'contain' }}
             />
+          </div>
+        </div>
+      )}
+
+      {project.videos && project.videos.length > 0 && (
+        <div style={{ marginBottom: '4rem' }}>
+          <h2 style={{ fontSize: '1.5rem', marginBottom: '1.5rem', textAlign: 'center' }}>
+            <i className="fas fa-play-circle" style={{ marginRight: '0.5rem', color: 'var(--accent-cyan)' }}></i>
+            Demo Videos
+          </h2>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '2rem' }}>
+            {project.videos.map((v, i) => (
+              <div key={i} className="card" style={{ padding: '1.25rem', display: 'flex', flexDirection: 'column' }}>
+                <div style={{
+                  borderRadius: '12px', overflow: 'hidden', background: '#000',
+                  border: '2px solid rgba(168, 85, 247, 0.4)',
+                  boxShadow: '0 0 30px rgba(168, 85, 247, 0.2)',
+                  aspectRatio: '16 / 9'
+                }}>
+                  <video src={v.src} controls muted loop playsInline preload="metadata"
+                    style={{ width: '100%', height: '100%', display: 'block', objectFit: 'contain' }} />
+                </div>
+                <h3 style={{ fontSize: '1.1rem', color: 'var(--accent-cyan)', margin: '1rem 0 0.4rem' }}>{v.title}</h3>
+                {v.caption && <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem' }}>{v.caption}</p>}
+              </div>
+            ))}
           </div>
         </div>
       )}

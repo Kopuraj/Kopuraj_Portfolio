@@ -18,6 +18,15 @@ export default function Projects() {
               display: 'flex', alignItems: 'center', justifyContent: 'center',
               borderBottom: '1px solid var(--border-color)', position: 'relative'
             }}>
+              {project.status && (
+                <span style={{
+                  position: 'absolute', top: '0.75rem', left: '0.75rem', zIndex: 1,
+                  padding: '0.25rem 0.7rem', borderRadius: '50px', fontSize: '0.75rem', fontWeight: 600,
+                  background: 'rgba(15, 15, 25, 0.85)', color: '#facc15', border: '1px solid rgba(250, 204, 21, 0.5)'
+                }}>
+                  <i className="fas fa-flask" style={{ marginRight: '0.35rem' }}></i>{project.status}
+                </span>
+              )}
               {project.coverImage ? (
                 <img src={project.coverImage} alt={project.title} style={{ width: '100%', height: '100%', objectFit: project.imageFit || 'cover' }} />
               ) : (

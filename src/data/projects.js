@@ -1,5 +1,44 @@
 export const projects = [
   {
+    id: 'her-voice-care',
+    title: 'HerVoice Care - Private Healthcare Communication for Deaf Women',
+    status: 'Prototype',
+    statusNote: 'This project is a design prototype only. We designed and prototyped the full patient and doctor experience in Figma for the Artemia 2.0 Ideathon (Women\'s Safety theme); it has not been implemented as a working application yet.',
+    shortDesc: 'A privacy-first, picture-first mobile and web prototype that helps Deaf and hard-of-hearing women in Sri Lanka talk to a doctor privately, understand their care, consent to examinations and quietly reach help.',
+    coverImage: '/images/projects/her-voice-care/cover.png',
+    imageFit: 'cover',
+    icon: 'fa-hands',
+    tech: ['Figma', 'FigJam', 'Adobe Illustrator', 'UX Research', 'WCAG 2.2', 'PWA (planned)', 'React / Next.js (planned)', 'FastAPI (planned)', 'PostgreSQL (planned)'],
+    videos: [
+      { src: '/images/projects/her-voice-care/patient-side.mp4', title: 'Patient App Walkthrough', caption: 'Disguised Notes-style start, picture health card, one-time QR sharing, Private Moment, touch-consent cards and the Show-Me Check.' },
+      { src: '/images/projects/her-voice-care/doctor-side.mp4', title: 'Doctor Web View Walkthrough', caption: 'Appointments dashboard, Private Moment requests, visit-code scan, visual reply cards, examination consent status and the understanding check.' }
+    ],
+    overview: 'HerVoice Care was designed by Team ByteStorm (University of Ruhuna) for the Artemia 2.0 Ideathon under the Women\'s Safety theme. Deaf and hard-of-hearing women in Sri Lanka usually cannot talk to a doctor without a family member interpreting, so they lose privacy, hide or delay sensitive health problems, cannot give real consent to examinations and have no safe moment to ask for help if the interpreter is the person harming them. Rather than building another sign-language translator, HerVoice Care focuses on the 10-15 minutes inside the consultation room, making it private, understood, consented and safe. It consists of a patient mobile app (PWA), a doctor web view opened by scanning the patient\'s QR code, and a verified library of pictures and reply cards in Sinhala, Tamil and English.',
+    features: [
+      {
+        title: 'Private Moment',
+        desc: 'A discreet, accessible request in Sinhala, Tamil or English that asks the doctor for a confidential conversation, so she never has to explain the request through her companion.'
+      },
+      {
+        title: 'Show-Me Check',
+        desc: 'After an explanation, the doctor starts a short picture-based check. If she is unsure, the doctor explains again in a different visual way and repeats the check, confirming real understanding.'
+      },
+      {
+        title: 'Patient-Controlled Sharing',
+        desc: 'She prepares a private health card and gives the doctor temporary access through a one-time QR code, choosing exactly what to share and revoking access at any time. Every access is recorded in her consent ledger.'
+      },
+      {
+        title: 'Safety & Consent by Design',
+        desc: 'A Notes-style disguise with decoy PIN and quick-exit, a silent safety check that discreetly flags the doctor to offer a hospital GBV referral, and Yes / Wait / Stop touch-consent cards before any examination.'
+      }
+    ],
+    images: [
+      { src: '/images/projects/her-voice-care/concept-screens.jpg', caption: 'Concept screens across the full visit' },
+      { src: '/images/projects/her-voice-care/visit-journey.jpg', caption: 'The five-stage visit journey' },
+      { src: '/images/projects/her-voice-care/system-concept.jpg', caption: 'Planned system concept' }
+    ]
+  },
+  {
     id: 'technova-business-management',
     title: 'TechNova - Business Management System',
     shortDesc: 'A sample business management system with core modules for managing employees, clients, projects, authentication, and RBAC.',
@@ -108,6 +147,10 @@ export const projects = [
     coverImage: '/images/projects/transport/Gemini_Generated_Image_agmcngagmcngagmc.png',
     imageFit: 'contain',
     icon: 'fa-bus',
+    videos: [
+      { src: '/images/projects/transport/passenger-dashboard.mp4', title: 'Passenger Dashboard', caption: 'Live bus tracking, route search and ETA from the commuter\'s view' },
+      { src: '/images/projects/transport/driver-dashboard.mp4', title: 'Driver Dashboard', caption: 'Driver-side app that shares live location and trip status' }
+    ],
     tech: ['Flutter', 'Node.js/Spring Boot', 'Firebase', 'Google Maps API'],
     overview: 'A comprehensive mobile application designed to simplify daily commutes. Users can track buses and trains in real-time, view live schedules, search for optimal routes, and receive instant alerts for delays or route changes. Built with a robust Flutter frontend and a scalable backend leveraging Firebase and Google Maps APIs.',
     features: [

@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Raw screen recordings (too large for GitHub, over 100 MB)
+Images/Her Voice Care/Doctor/
+Images/Her Voice Care/patient/
+Images/Her Voice Care/ByteStorm_Artemia_Proposal.docx
